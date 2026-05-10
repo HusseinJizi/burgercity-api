@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# SQLite-Datenbank (wird zur Laufzeit befüllt, nicht ins Repo)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# CSV-Datenfiles (zu groß / sensibel für Repo)
+data/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
